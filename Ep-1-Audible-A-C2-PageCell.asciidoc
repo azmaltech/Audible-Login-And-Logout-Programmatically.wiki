@@ -29,4 +29,3 @@ class PageCell: UICollectionViewCell {
   }
 }
 
-// https://www.letsbuildthatapp.com/course/Audible-Login-Walkthrough
